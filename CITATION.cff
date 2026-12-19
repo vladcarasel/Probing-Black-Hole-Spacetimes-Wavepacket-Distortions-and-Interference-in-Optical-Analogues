@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Optical analogues of black holes: wavepackets and interference (code)"
+license: MIT
+repository-code: "https://github.com/vladcarasel/Probing-Black-Hole-Spacetimes-Wavepacket-Distortions-and-Interference-in-Optical-Analogues"
+authors:
+  - family-names: Marchi
+    given-names: Edoardo
+    orcid: "https://orcid.org/0009-0009-5338-9949"
+  - family-names: Carasel
+    given-names: Vlad
+    orcid: "https://orcid.org/0009-0002-4397-9848"
+  - family-names: Oprea
+    given-names: George-Alexandru
+    orcid: "https://orcid.org/0009-0008-4888-8922"
+  - family-names: Niculica
+    given-names: Toma
+    orcid: "https://orcid.org/0009-0007-2726-9383"
+  - family-names: Couairon
+    given-names: Arnaud
+    orcid: "https://orcid.org/0000-0003-1883-0208"
+preferred-citation:
+  type: article
+  title: "Probing Black Hole Spacetimes: Wavepacket Distortions and Interference in Optical Analogues"
+  year: 2026
+  notes: "Preprint, HAL hal-05876013"
+  url: "https://hal.science/hal-05876013"
+  authors:
+    - family-names: Marchi
+      given-names: Edoardo
+    - family-names: Carasel
+      given-names: Vlad
+    - family-names: Oprea
+      given-names: George-Alexandru
+    - family-names: Niculica
+      given-names: Toma
+    - family-names: Couairon
+      given-names: Arnaud

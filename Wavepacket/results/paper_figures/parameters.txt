@@ -1,0 +1,11 @@
+Pulse 1
+  rms length  sigma_L = 30 um  (rms duration 100.1 fs)
+  rms widths  sigma_W = sigma_H = 2000 um
+  spectrum    lambda0 = 550 nm, rms 0.8032 nm (transform-limited: lambda0^2 / (4 pi sigma_L), x1.001)
+
+Black holes (R_S = 2M); physical / optical = 6e8 (as 3 km / 5 um before)
+  optical_1cm    M = 5000 um (R_S = 1 cm)   <->   gr_6000km   M = 3e+12 um (R_S = 6000 km)
+  optical_10cm   M = 50000 um (R_S = 10 cm)   <->   gr_60000km  M = 3e+13 um (R_S = 60000 km)
+
+comparison size sweep, M [um]: 5e3,1e4,2e4,5e4,1e5,5e6,5e8,5e10,3e12
+All other parameters: as set at the top of each program (b = 8 R_S, start 30 R_S, T_MAX, device edge, Cauchy A/B, ...).
